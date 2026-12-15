@@ -190,7 +190,7 @@ h1 {
 .tap-save:hover { transform:translateY(-2px); box-shadow:0 16px 30px rgba(25,30,27,.21); }
 .tap-save:active { transform:scale(.985); }
 
-.tap-links { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); margin-top:1rem; border-block:1px solid rgba(38,45,40,.13); }
+.tap-links { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); margin-top:1rem; border-block:1px solid rgba(38,45,40,.13); }
 
 .tap-links a {
   min-width: 0;
@@ -198,7 +198,7 @@ h1 {
   justify-items: center;
   align-content: center;
   gap: .2rem;
-  padding: 1rem .2rem .9rem;
+  padding: 1rem .1rem .9rem;
   border-right: 1px solid rgba(38,45,40,.13);
   text-align: center;
   text-decoration: none;
